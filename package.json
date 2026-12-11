@@ -46,7 +46,7 @@
     "compression": "^1.7.4",
     "cors": "^2.8.5",
     "express": "^5.2.1",
-    "lowdb": "^7.0.1",
+    "lowdb": "^8.0.1",
     "picocolors": "^1.1.1",
     "yargs": "^18.0.0"
   },
@@ -58,8 +58,8 @@
     "@types/node": "^26.6.5",
     "@types/supertest": "^7.2.0",
     "@types/yargs": "^17.0.32",
-    "@typescript-eslint/eslint-plugin": "8.72.0",
-    "@typescript-eslint/parser": "8.72.0",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
     "@vitest/coverage-v8": "^5.0.5",
     "eslint": "^10.0.2",
     "eslint-config-prettier": "^10.1.8",
@@ -68,7 +68,7 @@
     "supertest": "^7.1.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript7": "npm:typescript@^7.0.2",
-    "typescript-eslint": "8.72.0",
+    "typescript-eslint": "8.75.0",
     "vitest": "^5.0.5"
   }
 }
